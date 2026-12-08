@@ -1,0 +1,92 @@
+[
+  {
+    "code": "QUAL-HNTE",
+    "name": "高新技术企业",
+    "verification": "公开查询",
+    "validity": "认定有效期 3 年，到期需重新认定"
+  },
+  {
+    "code": "QUAL-SRDI",
+    "name": "专精特新中小企业",
+    "verification": "公开查询",
+    "validity": "认定有效期 3 年"
+  },
+  {
+    "code": "QUAL-ISO9001",
+    "name": "ISO 9001 质量管理体系认证",
+    "verification": "员工查验证书",
+    "validity": "证书有效期 3 年，每年监督审核"
+  },
+  {
+    "code": "QUAL-ISO27001",
+    "name": "ISO 27001 信息安全管理体系认证",
+    "verification": "员工查验证书",
+    "validity": "证书有效期 3 年，每年监督审核"
+  },
+  {
+    "code": "QUAL-ISO14001",
+    "name": "ISO 14001 环境管理体系认证",
+    "verification": "员工查验证书",
+    "validity": "证书有效期 3 年，每年监督审核"
+  },
+  {
+    "code": "QUAL-MLPS",
+    "name": "网络安全等级保护备案",
+    "verification": "公开查询",
+    "validity": "备案证明长期有效，等级变更需重新备案"
+  },
+  {
+    "code": "QUAL-MEDDEV",
+    "name": "医疗器械生产/经营许可",
+    "verification": "公开查询",
+    "validity": "许可证有效期 5 年"
+  },
+  {
+    "code": "QUAL-SWCOPY",
+    "name": "软件著作权登记",
+    "verification": "公开查询",
+    "validity": "登记证书长期有效"
+  },
+  {
+    "code": "QUAL-PATENT",
+    "name": "专利（发明/实用新型/外观）",
+    "verification": "公开查询",
+    "validity": "发明 20 年、实用新型与外观 10 年，自申请日起算"
+  },
+  {
+    "code": "QUAL-TM",
+    "name": "商标注册证",
+    "verification": "公开查询",
+    "validity": "有效期 10 年，可续展"
+  },
+  {
+    "code": "QUAL-CMMI",
+    "name": "CMMI 能力成熟度模型认证",
+    "verification": "员工查验证书",
+    "validity": "评估有效期 3 年"
+  },
+  {
+    "code": "QUAL-ISO20000",
+    "name": "ISO 20000 IT 服务管理体系认证",
+    "verification": "员工查验证书",
+    "validity": "证书有效期 3 年"
+  },
+  {
+    "code": "QUAL-ISO27701",
+    "name": "ISO 27701 隐私信息管理体系认证",
+    "verification": "员工查验证书",
+    "validity": "证书有效期 3 年"
+  },
+  {
+    "code": "QUAL-SOC2",
+    "name": "SOC 2 Type II 报告",
+    "verification": "员工查验证书",
+    "validity": "报告覆盖期通常 12 个月，需逐年更新"
+  },
+  {
+    "code": "QUAL-ICP",
+    "name": "增值电信业务经营许可证",
+    "verification": "公开查询",
+    "validity": "许可证有效期 5 年"
+  }
+]
