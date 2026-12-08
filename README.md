@@ -1,6 +1,6 @@
 # 资质认证与技术栈标签字典
 
-交付 pid 2405（S1-DD-026）。两组字典均提供 **xlsx 与 Markdown 两种格式**，由同一份 JSON 数据源生成，避免双格式漂移。
+交付 pid 2405（S1-DD-026）。两组字典均提供 **xlsx 与 Markdown 两种格式**，由同一份常量表（`scripts/generate.py`）生成三种格式，避免漂移。
 
 ## 交付物
 
@@ -8,7 +8,7 @@
 |---|---|
 | `QUALIFICATIONS.md` / `tag_dictionaries.xlsx`（页签「资质认证」） | **15 项**资质认证：编码、名称、核验方式、有效期规则 |
 | `TECH_STACK.md` / `tag_dictionaries.xlsx`（页签「技术栈」） | **42 项**技术栈：编码、名称、五组分组、搜索别名 |
-| `data/qualifications.json` / `data/tech_stack.json` | 唯一数据源，两种格式都从它生成 |
+| `data/qualifications.json` / `data/tech_stack.json` | 机读结构化数据，与另两种格式同源生成 |
 | `scripts/generate.py` | 生成 Markdown + xlsx |
 | `scripts/validate.py` | 命令行校验（三条验收 + 双格式一致性） |
 | `tests/test_dictionaries.py` | 8 条 pytest 断言，逐条对应验收标准 |
@@ -19,7 +19,7 @@
 pip install -r requirements.txt
 python -m pytest          # 8 passed
 python scripts/validate.py  # PASS 资质 15 项 / 技术栈 42 项 / 两组编码冲突 0 / xlsx+Markdown 一致
-python scripts/generate.py  # 从 JSON 重新生成两种格式（内容不变）
+python scripts/generate.py  # 从内嵌常量表重新生成三种格式（内容不变）
 ```
 
 ## 三条验收标准
