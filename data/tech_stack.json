@@ -1,0 +1,340 @@
+[
+  {
+    "code": "TECH-AI-PYTHON",
+    "name": "Python",
+    "group": "AI 与数据",
+    "aliases": [
+      "py",
+      "Python3"
+    ]
+  },
+  {
+    "code": "TECH-AI-PYTORCH",
+    "name": "PyTorch",
+    "group": "AI 与数据",
+    "aliases": [
+      "torch"
+    ]
+  },
+  {
+    "code": "TECH-AI-TENSORFLOW",
+    "name": "TensorFlow",
+    "group": "AI 与数据",
+    "aliases": [
+      "TF"
+    ]
+  },
+  {
+    "code": "TECH-AI-ONNX",
+    "name": "ONNX",
+    "group": "AI 与数据",
+    "aliases": [
+      "Open Neural Network Exchange"
+    ]
+  },
+  {
+    "code": "TECH-DATA-PG",
+    "name": "PostgreSQL",
+    "group": "AI 与数据",
+    "aliases": [
+      "PG",
+      "Postgres"
+    ]
+  },
+  {
+    "code": "TECH-DATA-PGVECTOR",
+    "name": "pgvector",
+    "group": "AI 与数据",
+    "aliases": [
+      "PG 向量扩展"
+    ]
+  },
+  {
+    "code": "TECH-DATA-REDIS",
+    "name": "Redis",
+    "group": "AI 与数据",
+    "aliases": [
+      "缓存库"
+    ]
+  },
+  {
+    "code": "TECH-DATA-KAFKA",
+    "name": "Kafka",
+    "group": "AI 与数据",
+    "aliases": [
+      "Apache Kafka"
+    ]
+  },
+  {
+    "code": "TECH-DATA-SPARK",
+    "name": "Spark",
+    "group": "AI 与数据",
+    "aliases": [
+      "Apache Spark"
+    ]
+  },
+  {
+    "code": "TECH-DATA-PANDAS",
+    "name": "Pandas",
+    "group": "AI 与数据",
+    "aliases": [
+      "pandas"
+    ]
+  },
+  {
+    "code": "TECH-CLOUD-DOCKER",
+    "name": "Docker",
+    "group": "云与基础设施",
+    "aliases": [
+      "容器引擎"
+    ]
+  },
+  {
+    "code": "TECH-CLOUD-K8S",
+    "name": "Kubernetes",
+    "group": "云与基础设施",
+    "aliases": [
+      "K8s"
+    ]
+  },
+  {
+    "code": "TECH-CLOUD-NGINX",
+    "name": "Nginx",
+    "group": "云与基础设施",
+    "aliases": [
+      "反向代理"
+    ]
+  },
+  {
+    "code": "TECH-CLOUD-TERRAFORM",
+    "name": "Terraform",
+    "group": "云与基础设施",
+    "aliases": [
+      "IaC"
+    ]
+  },
+  {
+    "code": "TECH-CLOUD-PROMETHEUS",
+    "name": "Prometheus",
+    "group": "云与基础设施",
+    "aliases": [
+      "监控采集"
+    ]
+  },
+  {
+    "code": "TECH-CLOUD-GRAFANA",
+    "name": "Grafana",
+    "group": "云与基础设施",
+    "aliases": [
+      "可视化面板"
+    ]
+  },
+  {
+    "code": "TECH-CLOUD-GITLABCI",
+    "name": "GitLab CI",
+    "group": "云与基础设施",
+    "aliases": [
+      "CI/CD 流水线"
+    ]
+  },
+  {
+    "code": "TECH-CLOUD-AWS",
+    "name": "Amazon Web Services",
+    "group": "云与基础设施",
+    "aliases": [
+      "AWS"
+    ]
+  },
+  {
+    "code": "TECH-CLOUD-ALIYUN",
+    "name": "阿里云",
+    "group": "云与基础设施",
+    "aliases": [
+      "Aliyun"
+    ]
+  },
+  {
+    "code": "TECH-FE-REACT",
+    "name": "React",
+    "group": "前端与移动端",
+    "aliases": [
+      "ReactJS"
+    ]
+  },
+  {
+    "code": "TECH-FE-TS",
+    "name": "TypeScript",
+    "group": "前端与移动端",
+    "aliases": [
+      "TS"
+    ]
+  },
+  {
+    "code": "TECH-FE-VUE",
+    "name": "Vue",
+    "group": "前端与移动端",
+    "aliases": [
+      "VueJS"
+    ]
+  },
+  {
+    "code": "TECH-FE-TDESIGN",
+    "name": "TDesign",
+    "group": "前端与移动端",
+    "aliases": [
+      "腾讯设计体系"
+    ]
+  },
+  {
+    "code": "TECH-FE-VITE",
+    "name": "Vite",
+    "group": "前端与移动端",
+    "aliases": [
+      "前端构建工具"
+    ]
+  },
+  {
+    "code": "TECH-FE-PLAYWRIGHT",
+    "name": "Playwright",
+    "group": "前端与移动端",
+    "aliases": [
+      "端到端测试框架"
+    ]
+  },
+  {
+    "code": "TECH-FE-MINIAPP",
+    "name": "微信小程序原生框架",
+    "group": "前端与移动端",
+    "aliases": [
+      "小程序原生"
+    ]
+  },
+  {
+    "code": "TECH-FE-FLUTTER",
+    "name": "Flutter",
+    "group": "前端与移动端",
+    "aliases": [
+      "Dart UI 框架"
+    ]
+  },
+  {
+    "code": "TECH-FE-ELECTRON",
+    "name": "Electron",
+    "group": "前端与移动端",
+    "aliases": [
+      "桌面端壳"
+    ]
+  },
+  {
+    "code": "TECH-HW-ARMCORTEX",
+    "name": "ARM Cortex",
+    "group": "硬件与嵌入式",
+    "aliases": [
+      "ARM 内核"
+    ]
+  },
+  {
+    "code": "TECH-HW-STM32",
+    "name": "STM32",
+    "group": "硬件与嵌入式",
+    "aliases": [
+      "意法半导体 MCU"
+    ]
+  },
+  {
+    "code": "TECH-HW-ESP32",
+    "name": "ESP32",
+    "group": "硬件与嵌入式",
+    "aliases": [
+      "乐鑫 Wi-Fi MCU"
+    ]
+  },
+  {
+    "code": "TECH-HW-RTOS",
+    "name": "RTOS",
+    "group": "硬件与嵌入式",
+    "aliases": [
+      "实时操作系统"
+    ]
+  },
+  {
+    "code": "TECH-HW-MODBUS",
+    "name": "Modbus",
+    "group": "硬件与嵌入式",
+    "aliases": [
+      "工业现场总线"
+    ]
+  },
+  {
+    "code": "TECH-HW-MQTT",
+    "name": "MQTT",
+    "group": "硬件与嵌入式",
+    "aliases": [
+      "轻量消息协议"
+    ]
+  },
+  {
+    "code": "TECH-HW-CAN",
+    "name": "CAN 总线",
+    "group": "硬件与嵌入式",
+    "aliases": [
+      "Controller Area Network"
+    ]
+  },
+  {
+    "code": "TECH-IND-AUTOCAD",
+    "name": "AutoCAD",
+    "group": "工业软件",
+    "aliases": [
+      "CAD"
+    ]
+  },
+  {
+    "code": "TECH-IND-SOLIDWORKS",
+    "name": "SolidWorks",
+    "group": "工业软件",
+    "aliases": [
+      "三维建模"
+    ]
+  },
+  {
+    "code": "TECH-IND-PLM",
+    "name": "PLM",
+    "group": "工业软件",
+    "aliases": [
+      "产品生命周期管理"
+    ]
+  },
+  {
+    "code": "TECH-IND-MES",
+    "name": "MES",
+    "group": "工业软件",
+    "aliases": [
+      "制造执行系统"
+    ]
+  },
+  {
+    "code": "TECH-IND-SCADA",
+    "name": "SCADA",
+    "group": "工业软件",
+    "aliases": [
+      "数据采集与监控"
+    ]
+  },
+  {
+    "code": "TECH-IND-SIMULINK",
+    "name": "Simulink",
+    "group": "工业软件",
+    "aliases": [
+      "仿真建模"
+    ]
+  },
+  {
+    "code": "TECH-IND-MATLAB",
+    "name": "MATLAB",
+    "group": "工业软件",
+    "aliases": [
+      "科学计算"
+    ]
+  }
+]
